@@ -1,0 +1,32 @@
+[project]
+name = "mlchess"
+version = "0.1.0"
+description = "Neural network powered chess engine"
+readme = "README.md"
+authors = [
+    { name = "Magnus Sommarsjö", email = "18513718+magnussommarsjo@users.noreply.github.com" },
+]
+requires-python = ">=3.13"
+dependencies = ["chess>=1.11.2", "torch>=2.9.0"]
+
+[project.scripts]
+mlchess = "mlchess:main"
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cpu"
+
+[build-system]
+requires = ["uv_build>=0.9.4,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.1.6",
+    "jupytext>=1.18.1",
+    "pre-commit>=4.3.0",
+    "ruff>=0.14.2",
+]
+
+[tool.jupytext.formats]
+"notebooks/nbs/" = "ipynb"
+"notebooks/scripts/" = "py:percent"
