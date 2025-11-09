@@ -17,9 +17,3 @@ repos:
     - id: ruff-check
     # Run the formatter.
     - id: ruff-format
-
--   repo: https://github.com/mwouts/jupytext
-    rev: v1.18.1
-    hooks:
-    - id: jupytext
-      args: [--sync]
